@@ -1,0 +1,99 @@
+﻿V 5.2
+- Titres trop longs : défilement en boucle continue, avec pause au début de chaque tour, fondu sur les bords
+  et arrêt au survol de la souris. Fonctionne aussi sur mobile (artiste et titre sous la pochette).
+- Correction : le titre ne défilait plus (il était simplement coupé) quand l'option "Réduire les animations"
+  / "Effets d'animation" était activée dans Windows, macOS, Android ou iOS. Il défile désormais plus lentement.
+- Le player peut s'installer comme une application (PWA) : icônes (img/icons),
+  service worker (sw.js). Réglages de l'application dans config/manifest.webmanifest. Compatible PWABuilder pour le Google Play Store et le Microsoft Store.
+- Mise à jour simplifiée : l'index.html d'une version précédente fonctionne avec la V5.2 (défilement et application).
+- .htaccess : type du manifest, manifest et service worker toujours à jour.
+- Score PageSpeed mobile amélioré (test Lighthouse : 93 -> 99 en performance, 95 -> 100 en accessibilité) :
+  fond préchargé, l'historique charge des vignettes légères seulement à son ouverture (~1 Mo de moins au démarrage),
+  back.png n'est plus téléchargé sur mobile, images PNG recompressées sans perte, contraste du badge "En direct".
+
+V 5.1
+- Refonte complète du design (même disposition : titrage en haut, pochette en haut à droite, logo, play + pub, volume, réseaux sociaux).
+- Suppression de webradio.tools / Caramania : titrage lu directement sur le serveur (Icecast, Shoutcast v2, AzuraCast).
+- Pochettes via les API gratuites iTunes et Deezer (sans clé), avec contrôle de l'artiste pour éviter les mauvaises pochettes.
+- Suppression de jQuery, jQuery UI, jPlayer, du Flash (Jplayer.swf) et de dragscroll : les scripts chargés passent d'environ 790 Ko à environ 23 Ko (non minifiés et commentés).
+- Nouvelle configuration lisible (config/config.js) et fichier de couleurs (config/theme.css), avec exemple de thème sombre.
+- Icônes vectorielles (nettes sur tous les écrans), ajout de X et TikTok.
+- Nouvelle version mobile : grande pochette, titre sous la pochette, panneaux plein écran.
+- Bouton play animé (égaliseur, ondes, chargement), défilement automatique des titres trop longs.
+- Fond flouté aux couleurs de la pochette en cours.
+- Reconnexion automatique si le flux coupe.
+- Volume mémorisé d'une visite à l'autre.
+- Gestion du blocage de la lecture automatique par les navigateurs.
+- Titre et pochette sur l'écran de verrouillage du téléphone (Media Session).
+- Raccourcis clavier, accessibilité (lecteurs d'écran, navigation clavier).
+- Plus aucune alerte (popup) en cas d'erreur de titrage.
+- .htaccess corrigé : config.js et theme.css ne restent plus en cache un an.
+
+V 4.2
+- Nouvelle version Caramania (3.5.2 beta).
+- Ajout miniature réseaux sociaux.
+- Correction bug titrage trop long.
+
+V 4.1
+- Intégration du nouvel API Caramania.
+- Nouvelle architecture du fichier config.
+- Ajout de l'image header mobile distincte.
+- Correction bug caractères spéciaux.
+
+V 4.0
+- Ajout de l'affichage de l'historique de diffusion.
+- Ajout du support multiradios.
+- Correction bug slide volume.
+- Correction bug pochette au chargement.
+- Nouvelle icône live.
+- Nouvelle icône anti-Adblock.
+- Volume par défaut placé à 50%.
+
+V 3.2
+- Correction bugs.
+
+V 3.1
+- Correction bugs.
+
+V 3.0
+- Ajout de la pochette d'album.
+- Barre de volume "slideable"
+- Suppression de la barre de volume pour les mobiles, inutile. :)
+- Nouvelle icône Instagram
+- Nouveau favicon
+- Nouvelle image de fond du player en plein écran.
+
+V 2.2
+- Correction bug d'affiche de l'anti adblock.
+
+V 2.1
+- Ajout de l'avertissement Ad-block.
+- Mise en forme pour répondre au critère de Google Insights.
+- Optimisation de tous les codes.
+
+V 2.0
+- Refonte du design.
+- Correction des bugs qui rendait la lecture impossible sur mobile.
+- Nouveau player audio Jplayer .
+- Nouvelles options de configuration.
+- Nouvelles images.
+- Minifi des codes.
+- Ajout de Animate.css.
+
+
+V 1.2
+- Retitrage du fichier index.php en index.html (inutile, aucune fonction PHP).
+- Correction bugs d'affichage sur mobile et tablettes.
+- Fonctions javascrypt sous la "ligne de flottaison" pour optimiser la vitesse d'affichage des informations de la page.
+
+V 1.1
+- Optimisation du fichier player.js, avec informations de configuration pour shoutcast, icecast et radionomy.
+- Optimisation du fichier index.html.
+- Suppression de fichiers inutiles et retitrage d'autres. (plus claire)
+- Traduction FR/ENG des fichiers et de l'installation.
+- Intégration du Responsive design.
+- Correction bug d'affichage logo et pub.
+
+
+V 1.0
+- Première version stable

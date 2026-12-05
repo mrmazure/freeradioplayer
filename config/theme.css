@@ -1,0 +1,8 @@
+/* PLAYER MRMAZURE - COULEURS / COLORS
+   Toutes les autres teintes sont calculées automatiquement.
+   All other shades are generated automatically. */
+
+:root {
+  --color-main: #8f6cc4;   /* Boutons, volume, icônes / buttons, volume, icons */
+  --color-text: #29232f;   /* Texte / text */
+}

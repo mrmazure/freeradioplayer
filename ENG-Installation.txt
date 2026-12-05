@@ -1,0 +1,80 @@
+Player MR MAZURE - V 5.2
+Thank you for downloading my player!
+
+No PHP, no database: just upload the folder to your web hosting.
+
+UPDATE (you already use a previous version of the player):
+Replace all files and folders with the ones from this version, EXCEPT:
+   - the config/ folder
+   - the img/ folder
+   - the index.html file
+This way your settings, colors, images and links are kept.
+In config/ and img/, only copy the files and folders you do not have yet
+(in V5.2: config/manifest.webmanifest and the img/icons/ folder), without overwriting yours.
+
+------------
+
+1. config/config.js
+   - name       : your radio name.
+   - stream     : full address of your stream (e.g. "https://myserver.com:8000/live").
+   - nowPlaying : leave empty, song info is auto-detected (Icecast, Shoutcast v2, AzuraCast).
+                  If nothing shows, enter your API address, e.g. for AzuraCast:
+                  "https://myradio.com/api/nowplaying/my_radio"
+   - lang       : "fr" or "en".
+
+2. config/theme.css
+   Only two colors: --color-main (buttons, volume, icons) and --color-text (text).
+   All other shades are generated automatically.
+   Pick a dark text color (the player bars are white).
+
+3. img/ folder: replace images, keeping the same file names.
+   - header.png (770 x 80) and headermobile.png: your logo.
+   - back.png (770 x 275) and backmobile.png (980 x 275): center background.
+   - nocover.png: shown when no cover is found (ideally your square logo).
+   - favicon.png, social.png (600 x 314), antiab.png (behind a blocked ad).
+   - radios/: logos of your other webradios (200 x 200).
+   - icons/: app icons (see point 5).
+
+4. index.html: 4 numbered areas.
+   1. Radio infos (title, description, short app name on iPhone).
+   2. Other radios: replace # with the player address and radioX.png with the logo.
+   3. Advertising: your AdSense code (300 x 250), or delete it.
+   4. Social networks: replace # with your addresses, delete unused lines.
+
+5. App (PWA): your player can be installed as an app
+   (Android, iPhone, computer), without going through a store.
+   - config/manifest.webmanifest: name (full name), short_name (name under the icon, 12 characters max),
+     description, theme_color (status bar color), background_color (splash screen).
+   - img/icons/: replace the icons, keeping the same file names.
+     icon-192.png (192 x 192), icon-512.png (512 x 512), apple-touch-icon.png (180 x 180, iPhone),
+     maskable-512.png (512 x 512, full background: keep the logo inside the central circle, 80%).
+   - Your website must use https.
+   - Install: Chrome / Edge, "Install" icon in the address bar or "Install app" menu.
+              iPhone (Safari): Share then "Add to Home Screen".
+   - To publish on the Google Play Store or Microsoft Store: https://www.pwabuilder.com
+     (enter your player address, the site builds the app).
+   - sw.js is the service worker: do not edit it. It only stores the page and images,
+     never the audio stream or song info.
+
+The css/ and js/ files are minified: do not edit them.
+
+------------
+
+COVERS: looked up for free on iTunes then Deezer (no key).
+HISTORY: provided by Shoutcast and AzuraCast. With Icecast, it builds up as songs play.
+
+IF SONG INFO DOES NOT SHOW:
+- Your website uses https? The stream must too.
+- Open the browser console (F12): the player logs the cause.
+- Fill in nowPlaying in config.js (see point 1).
+
+TIPS:
+- Pop-up: recommended size 770 x 496.
+- Keyboard: Space = play/pause, M = mute, arrows = volume, Esc = close a panel.
+
+------------
+
+License: Creative Commons Attribution 4.0 International.
+Thanks for their support and Tipeee donations to:
+Fabrice.N, William.H, Geoffrey.B, Fabrice.B, Frederic.S, Mathias.R, Mike.L, jerome.V
+--- https://www.tipeee.com/mrmazure

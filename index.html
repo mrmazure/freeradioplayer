@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<!-- PLAYER BY MRMAZURE - V 5.2 - Modifiez uniquement les zones numérotées 1 à 4 / Only edit numbered areas 1 to 4 -->
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<!-- ============ 1. INFOS RADIO : titre, description, image de partage ============ -->
+<title>Ma Radio - En direct</title>
+<meta name="description" content="Écoutez Ma Radio en direct.">
+<meta property="og:title" content="Ma Radio - En direct">
+<meta property="og:image" content="img/social.png">
+<meta name="apple-mobile-web-app-title" content="Ma Radio">
+<!-- ============ 1. FIN ============ -->
+
+<meta property="og:type" content="music.radio_station"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/png" href="img/favicon.png"><link rel="manifest" href="config/manifest.webmanifest"><link rel="apple-touch-icon" href="img/icons/apple-touch-icon.png"><meta name="theme-color" content="#ffffff"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="preload" as="image" href="img/backmobile.png" media="(max-width: 779px)" fetchpriority="high"><link rel="preload" as="image" href="img/back.png" media="(min-width: 780px)" fetchpriority="high"><link rel="stylesheet" href="config/theme.css"><link rel="stylesheet" href="css/style.min.css?v=5.2.4"><script src="config/config.js" defer></script><script src="js/player.min.js?v=5.2.4" defer></script></head><body><div id="backdrop"></div><main id="player" data-state="paused"><section id="radios" class="panel panel-radios" aria-hidden="true"><div class="panel-head"><h2 data-i18n="radios"></h2><button class="icon-btn" type="button" data-close data-icon="close" data-i18n-label="close"></button></div>
+
+<!-- ============ 2. AUTRES RADIOS ============
+     Remplacez # par l'adresse du player de la webradio, et radioX.png par son logo (200 x 200, dossier img/radios).
+     Copiez ou supprimez une ligne pour ajouter ou retirer une radio. -->
+<ul class="radio-grid">
+    <li><a href="#"><img src="img/radios/radio1.png" alt="Radio 1"></a></li>
+    <li><a href="#"><img src="img/radios/radio2.png" alt="Radio 2"></a></li>
+    <li><a href="#"><img src="img/radios/radio3.png" alt="Radio 3"></a></li>
+    <li><a href="#"><img src="img/radios/radio4.png" alt="Radio 4"></a></li>
+    <li><a href="#"><img src="img/radios/radio5.png" alt="Radio 5"></a></li>
+    <li><a href="#"><img src="img/radios/radio6.png" alt="Radio 6"></a></li>
+</ul>
+<!-- ============ 2. FIN ============ -->
+
+</section><header class="topbar"><span class="live-badge"><i></i><span data-i18n="live"></span></span><span class="station" data-np="station"></span><div class="now mq-box" aria-live="polite"><div class="mq"><span class="mq-item"><b data-np="artist"></b><span class="now-sep"> – </span><span data-np="title"></span></span></div></div></header><div class="brand"></div><div class="stage"><div class="stage-main"><div class="cover"><img id="cover" alt="" src="img/nocover.png"></div><div class="now-big" aria-hidden="true"><div class="mq-box"><div class="mq"><b class="mq-item" data-np="artist"></b></div></div><div class="mq-box"><div class="mq"><span class="mq-item" data-np="title"></span></div></div></div><button id="btn-play" class="play" type="button"><span class="spin"></span><i data-icon="play" class="ico-play"></i><i data-icon="pause" class="ico-pause"></i><span class="eq"><i></i><i></i><i></i><i></i></span></button><p class="hint" id="hint"></p></div><div class="stage-ad"><div class="ad-box">
+
+<!-- ============ 3. PUBLICITÉ (300 x 250) ============
+     Remplacez ce bloc par votre code AdSense, ou supprimez-le. -->
+
+<!-- ============ 3. FIN ============ -->
+
+</div></div></div><section id="history" class="panel panel-history" aria-hidden="true"><div class="panel-head"><h2 data-i18n="history"></h2><button class="icon-btn" type="button" data-close data-icon="close" data-i18n-label="close"></button></div><ol class="history-list" id="history-list"></ol></section><nav class="controls"><button class="icon-btn" type="button" data-open="radios" data-icon="grid" data-i18n-label="radios"></button><span class="sep"></span><button class="icon-btn" type="button" id="btn-mute" data-i18n-label="mute"><i data-icon="vol" class="ico-vol"></i><i data-icon="muted" class="ico-muted"></i></button><input type="range" id="volume" class="volume" min="0" max="100" value="50" data-i18n-label="volume"><button class="icon-btn vol-max" type="button" id="btn-max" data-icon="max" data-i18n-label="max"></button><span class="sep"></span><button class="icon-btn" type="button" data-open="history" data-icon="history" data-i18n-label="history"></button></nav><footer class="social"><ul>
+
+<!-- ============ 4. RÉSEAUX SOCIAUX ============
+     Remplacez # par l'adresse de votre page. Supprimez les lignes inutiles.
+     Icônes : facebook, instagram, youtube, x, tiktok -->
+<li><a href="#" data-icon="facebook"></a></li>
+<li><a href="#" data-icon="instagram"></a></li>
+<li><a href="#" data-icon="youtube"></a></li>
+<li><a href="#" data-icon="x"></a></li>
+<li><a href="#" data-icon="tiktok"></a></li>
+<!-- ============ 4. FIN ============ -->
+
+</ul></footer></main></body></html>

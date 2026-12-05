@@ -1,0 +1,80 @@
+Player MR MAZURE - V 5.2
+Merci d'avoir téléchargé mon player !
+
+Aucun PHP, aucune base de données : envoyez simplement le dossier sur votre hébergement.
+
+MISE À JOUR (vous utilisez déjà une version précédente du player) :
+Remplacez tous les fichiers et dossiers par ceux de cette version, SAUF :
+   - le dossier config/
+   - le dossier img/
+   - le fichier index.html
+Vos réglages, vos couleurs, vos images et vos liens sont ainsi conservés.
+Dans config/ et img/, copiez uniquement les fichiers et dossiers que vous n'avez pas encore
+(en V5.2 : config/manifest.webmanifest et le dossier img/icons/), sans écraser les vôtres.
+
+------------
+
+1. config/config.js
+   - name       : le nom de votre radio.
+   - stream     : l'adresse complète de votre flux (ex : "https://monserveur.com:8000/live").
+   - nowPlaying : laissez vide, le titrage est détecté automatiquement (Icecast, Shoutcast v2, AzuraCast).
+                  Si rien ne s'affiche, indiquez l'adresse de votre API, par exemple pour AzuraCast :
+                  "https://maradio.com/api/nowplaying/ma_radio"
+   - lang       : "fr" ou "en".
+
+2. config/theme.css
+   Deux couleurs seulement : --color-main (boutons, volume, icônes) et --color-text (texte).
+   Toutes les autres teintes sont calculées automatiquement.
+   Choisissez une couleur de texte foncée (les barres du player sont blanches).
+
+3. Dossier img/ : remplacez les images en gardant le même nom.
+   - header.png (770 x 80) et headermobile.png : votre logo.
+   - back.png (770 x 275) et backmobile.png (980 x 275) : le fond central.
+   - nocover.png : affichée quand aucune pochette n'est trouvée (idéalement votre logo, carré).
+   - favicon.png, social.png (600 x 314), antiab.png (derrière la pub bloquée).
+   - radios/ : logos de vos autres webradios (200 x 200).
+   - icons/ : icônes de l'application (voir point 5).
+
+4. index.html : 4 zones numérotées.
+   1. Infos radio (titre, description, nom court de l'application sur iPhone).
+   2. Autres radios : remplacez # par l'adresse du player et radioX.png par le logo.
+   3. Publicité : votre code AdSense (300 x 250), ou supprimez-le.
+   4. Réseaux sociaux : remplacez # par vos adresses, supprimez les lignes inutiles.
+
+5. Application (PWA) : votre player peut s'installer comme une application
+   (Android, iPhone, ordinateur), sans passer par un store.
+   - config/manifest.webmanifest : name (nom complet), short_name (nom sous l'icône, 12 caractères max),
+     description, theme_color (couleur de la barre d'état), background_color (écran de démarrage).
+   - img/icons/ : remplacez les icônes en gardant le même nom.
+     icon-192.png (192 x 192), icon-512.png (512 x 512), apple-touch-icon.png (180 x 180, iPhone),
+     maskable-512.png (512 x 512, fond plein : gardez le logo dans le cercle central, 80 %).
+   - Le site doit être en https.
+   - Installation : Chrome / Edge, icône "Installer" dans la barre d'adresse ou menu "Installer l'application".
+                    iPhone (Safari) : Partager puis "Sur l'écran d'accueil".
+   - Pour publier sur le Google Play Store ou le Microsoft Store : https://www.pwabuilder.com
+     (indiquez l'adresse de votre player, le site génère l'application).
+   - sw.js est le service worker : ne le modifiez pas. Il ne garde en mémoire que la page et
+     les images, jamais le flux audio ni le titrage.
+
+Les fichiers css/ et js/ sont minifiés : ne les modifiez pas.
+
+------------
+
+POCHETTES : recherchées gratuitement sur iTunes puis Deezer (sans clé).
+HISTORIQUE : fourni par Shoutcast et AzuraCast. Avec Icecast, il se construit au fil des titres.
+
+SI LE TITRAGE NE S'AFFICHE PAS :
+- Votre site est en https ? Le flux doit l'être aussi.
+- Ouvrez la console du navigateur (F12) : le player y indique la cause.
+- Renseignez nowPlaying dans config.js (voir point 1).
+
+ASTUCES :
+- Pop-up : taille recommandée 770 x 496.
+- Clavier : Espace = lecture/pause, M = muet, flèches = volume, Échap = fermer un panneau.
+
+------------
+
+Licence : Creative Commons Attribution 4.0 International.
+Merci pour leur soutien et leurs dons Tipeee à :
+Fabrice.N, William.H, Geoffrey.B, Fabrice.B, Frederic.S, Mathias.R, Mike.L, jerome.V
+--- https://www.tipeee.com/mrmazure
