@@ -1,4 +1,4 @@
-# Player MR MAZURE — V5.2
+# Free Radio Player - By MrMazure
 
 Player web gratuit pour webradio. **Aucun PHP, aucune base de données** : envoyez le dossier sur votre hébergement, renseignez l'adresse de votre flux, c'est en ligne.
 
